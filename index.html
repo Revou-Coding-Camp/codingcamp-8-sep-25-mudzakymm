@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Company Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <!-- Logo -->
+      <a class="brand" href="#home">
+        <img src="C:\Users\62813\OneDrive\Documents\RevoU\codingcamp-8-sep-25-mudzakymm\Assets\Celestia_Academy_Emblem.webp" alt="Company Logo" class="logo">
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#profile">Our Profile</a></li>
+          <li><a href="#visi">Visi Misi</a></li>
+          <li><a href="#message">Message Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="banner container">
+      <div class="banner-inner">
+        <h1 id="welcomeText">Hi, Welcome To Website</h1>
+        <p class="tagline">Empowering Ideas with Technology</p>
+      </div>
+    </section>
+
+    <!-- Our Headquarter -->
+    <section id="profile" class="container">
+      <h2>Our Headquarter</h2>
+      <div class="hq-grid">
+        <figure class="circle">
+          <img src="C:\Users\62813\OneDrive\Documents\RevoU\codingcamp-8-sep-25-mudzakymm\Assets\WhatsApp Image 2025-09-13 at 10.08.00_bfc8d5c2.jpg" alt="Tokyo">
+          <figcaption>Tokyo</figcaption>
+        </figure>
+        <figure class="circle">
+          <img src="C:\Users\62813\OneDrive\Documents\RevoU\codingcamp-8-sep-25-mudzakymm\Assets\WhatsApp Image 2025-09-13 at 10.04.51_efbda848.jpg" alt="Osaka">
+          <figcaption>Osaka</figcaption>
+        </figure>
+        <figure class="circle">
+          <img src="C:\Users\62813\OneDrive\Documents\RevoU\codingcamp-8-sep-25-mudzakymm\Assets\WhatsApp Image 2025-09-13 at 10.07.12_8980b188.jpg" alt="Kyoto">
+          <figcaption>Kyoto</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Visi Misi -->
+    <section id="visi" class="container">
+      <h2>Visi Misi</h2>
+      <div class="visi-misi">
+        <h3>Visi</h3>
+        <p>Menjadi perusahaan teknologi yang menghadirkan solusi inovatif untuk memudahkan kehidupan manusia dan mendorong kemajuan bisnis secara berkelanjutan.</p>
+
+        <h3>Misi</h3>
+        <ol>
+          <li>Mengembangkan produk dan layanan berbasis teknologi yang praktis dan relevan dengan kebutuhan pasar.</li>
+          <li>Mengutamakan riset dan inovasi untuk menciptakan solusi yang kompetitif dan efisien.</li>
+          <li>Memberikan pengalaman terbaik kepada pelanggan melalui teknologi yang andal dan mudah digunakan.</li>
+          <li>Membangun ekosistem digital yang mendukung pertumbuhan mitra dan komunitas.</li>
+          <li>Menjaga budaya kerja kolaboratif dan berorientasi pada pengembangan talenta teknologi.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Message Us -->
+    <section id="message" class="container message-wrap">
+      <h2>Message Us</h2>
+      <form id="messageForm" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="name">Nama</label>
+            <input type="text" id="name" name="name" required>
+            <small class="error" id="err-name"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <small class="error" id="err-email"></small>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" required>
+            <small class="error" id="err-phone"></small>
+          </div>
+          <div class="field field-full">
+            <label for="msg">Message</label>
+            <textarea id="msg" name="msg" rows="5" required></textarea>
+            <small class="error" id="err-msg"></small>
+          </div>
+          <div class="field field-full">
+            <button type="submit" class="btn">Submit</button>
+          </div>
+        </div>
+      </form>
+      <aside class="result-box">
+        <p><strong>Current time:</strong> <span id="currentTime"></span></p>
+        <p><strong>Name:</strong> <span id="rName">-</span></p>
+        <p><strong>Email:</strong> <span id="rEmail">-</span></p>
+        <p><strong>Phone:</strong> <span id="rPhone">-</span></p>
+        <p><strong>Message:</strong> <span id="rMsg">-</span></p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Created By mudzakymm</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
